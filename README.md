@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shadrack Kinsimba
+# Hi, I'm Shadrack Kinsimba
 ### Full Stack Developer · AI Engineer · IoT & Embedded Systems Engineer
  
  Open to remote, hybrid & on-site roles &nbsp;|&nbsp;  **Open to work**
@@ -63,6 +63,7 @@ Roles as a **Full Stack Developer, Software Engineer, AI/ML Engineer, IoT/Embedd
 | Destiny's Light Foundation | [destinyslightfoundation.org](https://www.destinyslightfoundation.org) |
 | Isanamuyawe | [isanamuyawe.org](https://isanamuyawe.org) |
 | Ramla CBO | [ramlacbo.org](https://ramlacbo.org) |
+| Hano Kwa Hano CBO  | [hanokwahano.org](https://hanokwahano.org) |
 | Reading Lenses | [readinglenses.org](https://readinglenses.org) · [Donate Portal](https://donate.readinglenses.org) |
 | Yeni Initiative | [yeniinitiative.org](https://yeniinitiative.org) · [Donate Portal](https://donate.yeniinitiative.org) |
 
