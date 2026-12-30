@@ -40,6 +40,7 @@ Roles as a **Full Stack Developer, Software Engineer, AI/ML Engineer, IoT/Embedd
 | Project | Link |
 |---|---|
 | Hadras Tech Solutions | [hadrastechsolutions.com](https://hadrastechsolutions.com) |
+| Measured CV SaaS | [measuredcv.com](https://measuredcv.com/) |
 | Digital Shop | [digitalshop.hadrastechsolutions.com](https://digitalshop.hadrastechsolutions.com) |
 | Shop | [shop.hadrastechsolutions.com](https://shop.hadrastechsolutions.com) |
 | Learning Platform | [learning.hadrastechsolutions.com](https://learning.hadrastechsolutions.com) |
