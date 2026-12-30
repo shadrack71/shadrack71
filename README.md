@@ -1,4 +1,3 @@
-# Hi, I'm Shadrack Kinsimba
 ### Full Stack Developer · AI Engineer · IoT & Embedded Systems Engineer
  
  Open to remote, hybrid & on-site roles &nbsp;|&nbsp;  **Open to work**
